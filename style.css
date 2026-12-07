@@ -19,13 +19,9 @@ around it. The post-content rules further down keep the published posts
 	--color-accent: #e7651a;
 	--color-accent-soft: rgba(231, 101, 26, 0.1);
 	--color-panel: #ffffff;
-	--color-panel-alt: #fcf7f4;
 	--color-border: #808080;
 	--color-border-light: #cccccc;
 	--color-rule: #e4e0dc;
-	--color-quote-border: #ebd4c8;
-	--color-archive-border: #cbd5d8;
-	--color-archive-accent: #8fa6ad;
 	--font-site-body: "PT Serif", Georgia, "Times New Roman", serif;
 	--font-content: Newsreader, Georgia, "Times New Roman", serif;
 	--font-heading: Lora, Georgia, "Times New Roman", serif;
@@ -485,10 +481,6 @@ pre code.hljs {
 }
 
 /* ── Legacy content hooks used inside published posts ───────────────── */
-.flickr-photo {
-	border: solid 1px #000000;
-}
-
 .flickr-frame {
 	float: right;
 	margin-left: 15px;
@@ -634,12 +626,6 @@ pre code.hljs {
 	margin: 4px auto 0;
 	text-align: center;
 	width: 80%;
-}
-
-.aboutme-photo {
-	float: left;
-	margin: 4px 18px 12px 0;
-	max-width: 160px;
 }
 
 /* ── Year and category archives ─────────────────────────────────────── */

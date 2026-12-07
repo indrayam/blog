@@ -9,7 +9,6 @@ This repository contains the static HTML blog published at [blog.indrayam.com](h
 - `aboutme.html`, `disclaimer.html`, and `404.html` — supporting site pages.
 - `style.css` — shared blog styling and responsive layout.
 - `js/` — browser scripts used by the pages; `archive.js` runs the year and category lists.
-- `tools/redesign.py` — the one-time script that moved every page to the shared layout (kept for reference, not deployed). Its `SITE_LINKS` list is kept in sync with the live nav.
 - `favicon.ico`, `apple-touch-icon.png` — the icon shared by every indrayam.com site.
 - `images/` — images and other media referenced by the site.
 - `robots.txt` and `sitemap.xml` — crawler guidance and published URL inventory.
